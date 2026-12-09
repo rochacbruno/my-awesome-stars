@@ -262,6 +262,7 @@
 - [rust](#rust)
 - [sass](#sass)
 - [scala](#scala)
+- [science](#science)
 - [scikit-learn](#scikit-learn)
 - [security](#security)
 - [security-tools](#security-tools)
@@ -4031,6 +4032,7 @@
 
 ## macos 
 
+- [kristoferlund/ostt](https://github.com/kristoferlund/ostt) - Open source voice-to-text for the terminal. Record from a hotkey, transcribe with any provider, pipe to AI or shell commands.
 - [snipt/snipt](https://github.com/snipt/snipt) - Snipt is a powerful text snippet expansion tool!
 - [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
 - [jtroo/kanata](https://github.com/jtroo/kanata) - Improve keyboard comfort and usability with advanced customization
@@ -5753,7 +5755,6 @@
 - [ambaxter/expert-rs](https://github.com/ambaxter/expert-rs) - 
 - [dropbox/pyannotate](https://github.com/dropbox/pyannotate) - Auto-generate PEP-484 annotations
 - [fedora-python/fedora-python](https://github.com/fedora-python/fedora-python) - Docs about Python in Fedora
-- [jessehamner/TechMillForKids](https://github.com/jessehamner/TechMillForKids) - An introductory workshop for binary math, basic electronics, logic gates, and basic computing operations. For kids as young as 9.
 - [dlight/p-macro](https://github.com/dlight/p-macro) - p!() is a macro used for printing values while debugging
 - [dgrunwald/rust-cpython](https://github.com/dgrunwald/rust-cpython) - Rust &lt;-&gt; Python bindings
 - [sciyoshi/dotmod](https://github.com/sciyoshi/dotmod) - Import Python packages from folders with dotted names
@@ -9633,6 +9634,10 @@
 - [kanaka/mal](https://github.com/kanaka/mal) - mal - Make a Lisp
 - [apache/predictionio-sdk-python](https://github.com/apache/predictionio-sdk-python) - PredictionIO Python SDK
 - [apache/predictionio](https://github.com/apache/predictionio) - PredictionIO, a machine learning server for developers and ML engineers.
+
+## science 
+
+- [jessehamner/TechMillForKids](https://github.com/jessehamner/TechMillForKids) - An introductory workshop for binary math, basic electronics, logic gates, and basic computing operations. For kids as young as 9.
 
 ## scikit-learn 
 
