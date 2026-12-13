@@ -3558,7 +3558,7 @@
 
 - [sebastienrousseau/frontmatter-gen](https://github.com/sebastienrousseau/frontmatter-gen) - Rust library & CLI (fmg) to extract, parse, validate, and convert Markdown frontmatter across YAML 1.2, TOML, and JSON. Zero unsafe code, 100% test coverage, Miri & fuzz verified, HTML SEO meta-tag ge
 - [ynqa/jnv](https://github.com/ynqa/jnv) - Interactive JSON filter using jq
-- [pydantic/jiter](https://github.com/pydantic/jiter) - Fast iterable JSON parser.
+- [pydantic/jiter](https://github.com/pydantic/jiter) - Fast iterable JSON parser for python and rust
 - [skytable/skytable](https://github.com/skytable/skytable) - Skytable is a modern scalable NoSQL database with BlueQL, designed for performance, scalability and flexibility. Skytable gives you spaces, models, data types, complex collections and more to build po
 - [yamafaktory/jql](https://github.com/yamafaktory/jql) - A JSON Query Language CLI tool
 - [stefankoegl/python-json-patch](https://github.com/stefankoegl/python-json-patch) - Applying JSON Patches in Python
@@ -7236,7 +7236,6 @@
 - [niwinz/django-sse](https://github.com/niwinz/django-sse) - HTML5 Server-Sent Events integration for Django
 - [saippuakauppias/temp-mail](https://github.com/saippuakauppias/temp-mail) - 📬 A python API wrapper for temp-mail.org
 - [frequent/tabview](https://github.com/frequent/tabview) - jQuery Mobile tabs
-- [ghepting/jquery-responsive-text](https://github.com/ghepting/jquery-responsive-text) - Make your text sizing responsive!
 - [rzimmerman/kal](https://github.com/rzimmerman/kal) - A powerful, easy-to-use, and easy-to-read programming language for the future.
 - [netpro2k/hubot-skype](https://github.com/netpro2k/hubot-skype) - Skype adapter for hubot
 - [opensourcehacker/sevabot](https://github.com/opensourcehacker/sevabot) - A Skype bot supporting integration with external services
@@ -7947,6 +7946,7 @@
 - [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts) - Intuitive, easy CLIs based on python type hints.
 - [shaliamekh/uv-docker-example](https://github.com/shaliamekh/uv-docker-example) - Medium article "Python package management with uv for dockerized environments"
 - [import-linter/import-linter](https://github.com/import-linter/import-linter) - Lint your Python architecture.
+- [pydantic/jiter](https://github.com/pydantic/jiter) - Fast iterable JSON parser for python and rust
 - [deliro/moka-py](https://github.com/deliro/moka-py) - A high performance caching library for Python written in Rust
 - [dbcli/litecli](https://github.com/dbcli/litecli) - CLI for SQLite Databases with auto-completion and syntax highlighting
 - [semgrep/semgrep](https://github.com/semgrep/semgrep) - Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.
@@ -9209,7 +9209,7 @@
 - [trailbaseio/trailbase](https://github.com/trailbaseio/trailbase) - An open, sub-millisecond, single-executable Firebase alternative with type-safe APIs, built-in WebAssembly runtime, realtime subscriptions, auth, MCP and admin UI built on Rust, SQLite (PG) & Wasmtime
 - [tw93/Pake](https://github.com/tw93/Pake) - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 - [projectfluent/fluent-rs](https://github.com/projectfluent/fluent-rs) - Rust implementation of Project Fluent
-- [pydantic/jiter](https://github.com/pydantic/jiter) - Fast iterable JSON parser.
+- [pydantic/jiter](https://github.com/pydantic/jiter) - Fast iterable JSON parser for python and rust
 - [greymattergames/unbug](https://github.com/greymattergames/unbug) - Debug breakpoint assertions for Rust
 - [deliro/moka-py](https://github.com/deliro/moka-py) - A high performance caching library for Python written in Rust
 - [la10736/rstest](https://github.com/la10736/rstest) - Fixture-based test framework for Rust
