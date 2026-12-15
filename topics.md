@@ -4673,7 +4673,7 @@
 - [jdx/fnox](https://github.com/jdx/fnox) - encrypted/remote secret manager
 - [exo-explore/exo](https://github.com/exo-explore/exo) - Run frontier AI locally.
 - [benthomasson/shared-understanding](https://github.com/benthomasson/shared-understanding) - 
-- [openshift/installer](https://github.com/openshift/installer) - Install an OpenShift 4.x cluster
+- [openshift/installer](https://github.com/openshift/installer) - Install an OpenShift cluster
 - [nornir-automation/nornir](https://github.com/nornir-automation/nornir) - Pluggable multi-threaded framework with inventory management to help operate collections of devices
 - [kriten-io/kriten](https://github.com/kriten-io/kriten) - 
 - [rust-lang/bors](https://github.com/rust-lang/bors) - Rust implementation of bors used for various Rust components (e.g. the compiler).
@@ -4796,7 +4796,7 @@
 - [shanemcd/.emacs.d](https://github.com/shanemcd/.emacs.d) - My emacs config
 - [astral-sh/ty](https://github.com/astral-sh/ty) - An extremely fast Python type checker and language server, written in Rust.
 - [CestDiego/sudo-ai](https://github.com/CestDiego/sudo-ai) - 
-- [openai/codex](https://github.com/openai/codex) - Lightweight coding agent that runs in your terminal
+- [openai/codex](https://github.com/openai/codex) - Coding agent that runs in your terminal
 - [moonmoon/moonmoon](https://github.com/moonmoon/moonmoon) - moonmoon is a simple feed aggregator (planet like)
 - [pulp/pulp-service](https://github.com/pulp/pulp-service) - 
 - [faiface/par](https://github.com/faiface/par) - ⅋ — session types for Rust
