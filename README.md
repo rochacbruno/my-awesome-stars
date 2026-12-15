@@ -522,7 +522,7 @@
 - [openshift/machine-config-operator](https://github.com/openshift/machine-config-operator) - 
 - [dlvhdr/gh-enhance](https://github.com/dlvhdr/gh-enhance) - A Blazingly Fast Terminal UI for GitHub Actions
 - [allisson/secrets](https://github.com/allisson/secrets) - A lightweight secrets manager with envelope encryption, transit encryption, API auth, and audit logs.
-- [openshift/installer](https://github.com/openshift/installer) - Install an OpenShift 4.x cluster
+- [openshift/installer](https://github.com/openshift/installer) - Install an OpenShift cluster
 - [kriten-io/kriten](https://github.com/kriten-io/kriten) - 
 - [temporalio/temporal](https://github.com/temporalio/temporal) - Temporal service
 - [kubernetes/sample-controller](https://github.com/kubernetes/sample-controller) - Repository for sample controller. Complements sample-apiserver
@@ -4660,7 +4660,7 @@
 - [jprochazk/garde](https://github.com/jprochazk/garde) - A powerful validation library for Rust
 - [erikjuhani/basalt](https://github.com/erikjuhani/basalt) - TUI Application to manage Obsidian notes directly from the terminal
 - [CestDiego/sudo-ai](https://github.com/CestDiego/sudo-ai) - 
-- [openai/codex](https://github.com/openai/codex) - Lightweight coding agent that runs in your terminal
+- [openai/codex](https://github.com/openai/codex) - Coding agent that runs in your terminal
 - [faiface/par](https://github.com/faiface/par) - ⅋ — session types for Rust
 - [par-team/par-lang](https://github.com/par-team/par-lang) - Par (⅋) is an experimental concurrent programming language. It's an attempt to bring the expressive power of linear logic into practice.
 - [lycheeverse/lychee](https://github.com/lycheeverse/lychee) - ⚡ Fast, async, stream-based link checker written in Rust. Finds broken URLs and mail addresses inside Markdown, HTML, reStructuredText, websites and more!
