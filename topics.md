@@ -1671,7 +1671,7 @@
 - [geldata/gel](https://github.com/geldata/gel) - Gel supercharges Postgres with a modern data model, graph queries, Auth & AI solutions, and much more.
 - [ivanceras/diwata](https://github.com/ivanceras/diwata) - A user-friendly database interface
 - [fazibear/defql](https://github.com/fazibear/defql) - Create elixir functions with SQL as a body.
-- [miguelgrinberg/Flask-Migrate](https://github.com/miguelgrinberg/Flask-Migrate) - SQLAlchemy database migrations for Flask applications using Alembic
+- [miguelgrinberg/Flask-Migrate](https://github.com/miguelgrinberg/Flask-Migrate) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-migrate
 - [citusdata/citus](https://github.com/citusdata/citus) - Distributed PostgreSQL as an extension
 - [ibis-project/ibis](https://github.com/ibis-project/ibis) - the portable Python dataframe library
 - [sdispater/orator](https://github.com/sdispater/orator) - The Orator ORM provides a simple yet beautiful ActiveRecord implementation.
@@ -2338,7 +2338,7 @@
 - [graphql-python/flask-graphql](https://github.com/graphql-python/flask-graphql) - Adds GraphQL support to your Flask application.
 - [ramnes/flask-aggregator](https://github.com/ramnes/flask-aggregator) - :fast_forward: Batch the GET requests to your REST API into a single POST
 - [diamond-org/flask-diamond](https://github.com/diamond-org/flask-diamond) - :gem: Flask-Diamond is a batteries-included Flask framework.
-- [miguelgrinberg/Flask-Migrate](https://github.com/miguelgrinberg/Flask-Migrate) - SQLAlchemy database migrations for Flask applications using Alembic
+- [miguelgrinberg/Flask-Migrate](https://github.com/miguelgrinberg/Flask-Migrate) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-migrate
 - [noirbizarre/flask-restplus](https://github.com/noirbizarre/flask-restplus) - Fully featured framework for fast, easy and documented API development with Flask
 - [vimalloc/flask-jwt-extended](https://github.com/vimalloc/flask-jwt-extended) - An open source Flask extension that provides JWT support (with batteries included)!
 - [christabor/flask_jsondash](https://github.com/christabor/flask_jsondash) - :snake: :bar_chart: :chart_with_upwards_trend: Build complex dashboards without any front-end code. Use your own endpoints. JSON config only. Ready to go.
@@ -2374,7 +2374,7 @@
 - [pallets/flask-website](https://github.com/pallets/flask-website) - The Flask website, built with Flask!
 - [pallets-eco/flask-debugtoolbar](https://github.com/pallets-eco/flask-debugtoolbar) - A toolbar overlay for debugging Flask applications
 - [marshmallow-code/webargs](https://github.com/marshmallow-code/webargs) - A friendly library for parsing HTTP request arguments, with built-in support for popular web frameworks, including Flask, Django, Bottle, Tornado, Pyramid, webapp2, Falcon, and aiohttp.
-- [miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Socket.IO integration for Flask applications.
+- [miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-socketio
 - [angstwad/elemental](https://github.com/angstwad/elemental) - A MVC-style project base for Flask applications
 - [rpicard/explore-flask](https://github.com/rpicard/explore-flask) - Source of Explore Flask book
 - [lepture/flask-oauthlib](https://github.com/lepture/flask-oauthlib) - YOU SHOULD USE https://github.com/lepture/authlib
@@ -8420,7 +8420,7 @@
 - [kennethreitz/maya](https://github.com/kennethreitz/maya) - Datetimes for Humans™
 - [thanethomson/statik](https://github.com/thanethomson/statik) - Multi-purpose static web site generator aimed at developers.
 - [zmqless/python-zeroless](https://github.com/zmqless/python-zeroless) - ZeroMQ for Pythonistas™
-- [miguelgrinberg/Flask-Migrate](https://github.com/miguelgrinberg/Flask-Migrate) - SQLAlchemy database migrations for Flask applications using Alembic
+- [miguelgrinberg/Flask-Migrate](https://github.com/miguelgrinberg/Flask-Migrate) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-migrate
 - [joowani/kq](https://github.com/joowani/kq) - Kafka-based Job Queue for Python
 - [xlwings/jsondiff](https://github.com/xlwings/jsondiff) - Diff JSON and JSON-like structures in Python
 - [noirbizarre/flask-restplus](https://github.com/noirbizarre/flask-restplus) - Fully featured framework for fast, easy and documented API development with Flask
@@ -8658,7 +8658,7 @@
 - [marshmallow-code/webargs](https://github.com/marshmallow-code/webargs) - A friendly library for parsing HTTP request arguments, with built-in support for popular web frameworks, including Flask, Django, Bottle, Tornado, Pyramid, webapp2, Falcon, and aiohttp.
 - [semente/django-smuggler](https://github.com/semente/django-smuggler) - Django Smuggler is a pluggable application for Django Web Framework that helps you to import/export fixtures via the automatically-generated administration interface.
 - [harelba/q](https://github.com/harelba/q) - q - Run SQL directly on delimited files and multi-file sqlite databases
-- [miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Socket.IO integration for Flask applications.
+- [miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-socketio
 - [python/pythondotorg](https://github.com/python/pythondotorg) - Source code for python.org
 - [bensquire/Digital-Ocean-Dynamic-DNS-Updater](https://github.com/bensquire/Digital-Ocean-Dynamic-DNS-Updater) - Digital Ocean Dynamic DNS Updater
 - [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) - scikit-learn: machine learning in Python
@@ -8710,7 +8710,7 @@
 - [googlearchive/PyDrive](https://github.com/googlearchive/PyDrive) - Google Drive API Python wrapper library
 - [tmux-python/tmuxp](https://github.com/tmux-python/tmuxp) - 🖥️ Session manager for tmux, built on libtmux.
 - [clarete/curdling](https://github.com/clarete/curdling) - Concurrent package manager for Python
-- [miguelgrinberg/Flask-Moment](https://github.com/miguelgrinberg/Flask-Moment) - Formatting of dates and times in Flask templates using moment.js.
+- [miguelgrinberg/Flask-Moment](https://github.com/miguelgrinberg/Flask-Moment) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-moment
 - [pallets/werkzeug](https://github.com/pallets/werkzeug) - The comprehensive WSGI web application library.
 - [pallets-eco/flask-rq](https://github.com/pallets-eco/flask-rq) - RQ (Redis Queue) integration for Flask and Quart applications.
 - [gruns/furl](https://github.com/gruns/furl) - 🌐 The easiest way to parse and modify URLs in Python.
