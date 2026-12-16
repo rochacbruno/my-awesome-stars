@@ -3126,7 +3126,7 @@
 - [pypa/pipfile](https://github.com/pypa/pipfile) - 
 - [zmqless/python-zeroless](https://github.com/zmqless/python-zeroless) - ZeroMQ for Pythonistas™
 - [vmesel/Python-Hands-On](https://github.com/vmesel/Python-Hands-On) - Conteúdo inicial para pessoas que tem interesse em Aprender Python
-- [miguelgrinberg/Flask-Migrate](https://github.com/miguelgrinberg/Flask-Migrate) - SQLAlchemy database migrations for Flask applications using Alembic
+- [miguelgrinberg/Flask-Migrate](https://github.com/miguelgrinberg/Flask-Migrate) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-migrate
 - [Yinzo/reprint](https://github.com/Yinzo/reprint) - a Python 2/3 module for binding variables and refreshing multi-line output in terminal.
 - [pulp/pulp](https://github.com/pulp/pulp) - ⛔️Pulp2 is EOL! ⛔️Pulp 2 platform code, including the server and base admin and consumer clients
 - [mtronrd/flasgger](https://github.com/mtronrd/flasgger) - Creates Swagger 2.0 API documentation for all your Flask views extracting specs from docstrings or referenced files
@@ -3850,7 +3850,7 @@
 - [justinmeister/Mario-Level-1](https://github.com/justinmeister/Mario-Level-1) - The first level of Super Mario Bros made with Python and Pygame.
 - [mrdon/flask](https://github.com/mrdon/flask) - A fork of flask to support asyncio
 - [DazWorrall/flask-sse](https://github.com/DazWorrall/flask-sse) - 
-- [miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Socket.IO integration for Flask applications.
+- [miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-socketio
 - [opps/opps](https://github.com/opps/opps) - A Django-based CMS for the magazines, newspappers websites and portals with high-traffic
 - [dabeaz/python-cookbook](https://github.com/dabeaz/python-cookbook) - Code samples from the "Python Cookbook, 3rd Edition", published by O'Reilly & Associates, May, 2013.
 - [python/pythondotorg](https://github.com/python/pythondotorg) - Source code for python.org
@@ -4057,7 +4057,7 @@
 - [hrishikeshio/Faker.py](https://github.com/hrishikeshio/Faker.py) - Python library to generate fake data
 - [quokkaproject/quokka-fundraising](https://github.com/quokkaproject/quokka-fundraising) - A module to create a fundraising website http://en.wikipedia.org/wiki/Fundraising
 - [mitsuhiko/speaklater](https://github.com/mitsuhiko/speaklater) - Lazy strings for Python
-- [miguelgrinberg/Flask-Moment](https://github.com/miguelgrinberg/Flask-Moment) - Formatting of dates and times in Flask templates using moment.js.
+- [miguelgrinberg/Flask-Moment](https://github.com/miguelgrinberg/Flask-Moment) - Mirror of https://code.miguelgrinberg.com/miguelgrinberg/flask-moment
 - [mbr/flask-kvsession](https://github.com/mbr/flask-kvsession) - A drop-in replacement for Flask's session handling using server-side sessions.
 - [mbr/simplekv](https://github.com/mbr/simplekv) - A simple key-value store for binary data.
 - [codelucas/easycomplete](https://github.com/codelucas/easycomplete) - A python autocompletion library. Easycomplete has a simple API and utilizes google's autocomplete results & the english dictionary for now.
