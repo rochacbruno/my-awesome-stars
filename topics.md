@@ -7127,7 +7127,6 @@
 - [facebookarchive/huxley](https://github.com/facebookarchive/huxley) - A testing system for catching visual regressions in Web applications.
 - [cenkalti/github-flask](https://github.com/cenkalti/github-flask) - 🍾 Flask extension for GitHub API
 - [dusty-phillips/orkiv](https://github.com/dusty-phillips/orkiv) - Examples from the Kivy tutorial I am developing at archlinux.me/dusty/
-- [shadow-box/Violent-Python-Examples](https://github.com/shadow-box/Violent-Python-Examples) - 
 - [liftoff/GateOne](https://github.com/liftoff/GateOne) - Gate One is an HTML5-powered terminal emulator and SSH client
 - [jamescasbon/flask-backbone-mongo](https://github.com/jamescasbon/flask-backbone-mongo) - experiments with backbone.js, flask and mongo
 - [rampatra/contentshare.js](https://github.com/rampatra/contentshare.js) - A jQuery Plugin which lets you Share what you Like
@@ -7197,7 +7196,7 @@
 - [jcarver989/raphy-charts](https://github.com/jcarver989/raphy-charts) - Charting library built on Raphael.js
 - [wanghetommy/ichartjs](https://github.com/wanghetommy/ichartjs) - An agent-first, JSON-driven visualization runtime for interactive charts, project views, and process diagrams with Canvas and SVG support.
 - [isnowfy/pydown](https://github.com/isnowfy/pydown) - An HTML5 presentation builder written by python
-- [MLstate/birdy](https://github.com/MLstate/birdy) - Micro-blogging engine
+- [opa-lang/birdy](https://github.com/opa-lang/birdy) - Micro-blogging engine
 - [apiguy/flask-classy](https://github.com/apiguy/flask-classy) - Class based views for Flask
 - [linsomniac/python-bottle-skeleton](https://github.com/linsomniac/python-bottle-skeleton) - A skeleton with examples for creating a bottle application.
 - [SamyPesse/glass.py](https://github.com/SamyPesse/glass.py) - Create python web applications for Google Glass
