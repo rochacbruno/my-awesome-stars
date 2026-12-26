@@ -832,7 +832,6 @@
 - [smoqadam/PyFladesk-rss-reader](https://github.com/smoqadam/PyFladesk-rss-reader) - simple rss reader by PyFladesk
 - [squadran2003/flask-bootstrap-apache-template](https://github.com/squadran2003/flask-bootstrap-apache-template) - A base template for flask app with all the css files included for twitter bootstrap, also included a wsgi file for deployment to a apache server.
 - [pragmaticivan/guia-do-trabalho-remoto](https://github.com/pragmaticivan/guia-do-trabalho-remoto) - :airplane: Conjunto de informações, experiências e burocracias para poder trabalhar remotamente para empresas do mundo todo
-- [lipis/flag-icons](https://github.com/lipis/flag-icons) - :flags: A curated collection of all country flags in SVG — plus the CSS for easier integration
 - [k2052/markdown-to-ebook](https://github.com/k2052/markdown-to-ebook) - Learn how to craft an ebook using markdown.
 - [rs/dashplay](https://github.com/rs/dashplay) - Easy dashboard screen management
 - [quokkaproject/theme_material](https://github.com/quokkaproject/theme_material) - Material Theme For Quokka CMS Front End
@@ -1132,6 +1131,7 @@
 - [rstacruz/bump-cli](https://github.com/rstacruz/bump-cli) - Command-line version incrementer
 - [ajacksified/song-of-github](https://github.com/ajacksified/song-of-github) - Let me play you the song of my contributions.
 - [deck-of-cards/deck-of-cards](https://github.com/deck-of-cards/deck-of-cards) - Deck of Cards (old version)
+- [lipis/flag-icons](https://github.com/lipis/flag-icons) - :flags: A curated collection of all country flags in SVG — plus the CSS for easier integration
 - [martinsbalodis/web-scraper-chrome-extension](https://github.com/martinsbalodis/web-scraper-chrome-extension) - Web data extraction tool implemented as chrome extension
 - [HellerCommaA/flask-material-lite](https://github.com/HellerCommaA/flask-material-lite) - An easy way to get started with Google's Material Lite in your next Flask project.
 - [nudeui/awesomplete](https://github.com/nudeui/awesomplete) - Ultra lightweight, usable, beautiful autocomplete with zero dependencies.
@@ -5496,7 +5496,7 @@
 - [joepvd/zsh-hints](https://github.com/joepvd/zsh-hints) - Easily display non-completable trivia right under your editing buffer
 - [rochacbruno/dundie-api](https://github.com/rochacbruno/dundie-api) - Projeto do Treinamento Python Web API LINUXtips
 - [eth-p/bat-extras](https://github.com/eth-p/bat-extras) - Bash scripts that integrate bat with various command line tools.
-- [Gogh-Co/Gogh](https://github.com/Gogh-Co/Gogh) - Gogh is a collection of color schemes for various terminal emulators, including Gnome Terminal, Pantheon Terminal, Tilix, and XFCE4 Terminal also compatible with iTerm on macOS. (https://gogh-co.githu
+- [Gogh-Co/Gogh](https://github.com/Gogh-Co/Gogh) - Color schemes for terminal emulators on Linux and macOS, including GNOME Terminal, Konsole, Alacritty, kitty, Ghostty, WezTerm and iTerm2. Browse them at https://gogh.website/
 - [Fmstrat/samba-domain](https://github.com/Fmstrat/samba-domain) - Samba Active Directory Domain Controller for Docker
 - [npryce/adr-tools](https://github.com/npryce/adr-tools) - Command-line tools for working with Architecture Decision Records
 - [rgarrigue/songbook](https://github.com/rgarrigue/songbook) - Song(E)book generation
