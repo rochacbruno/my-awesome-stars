@@ -2222,7 +2222,7 @@
 - [OpenPrinting/system-config-printer](https://github.com/OpenPrinting/system-config-printer) - Graphical user interface for CUPS administration
 - [billwparker/chat_application](https://github.com/billwparker/chat_application) - Chat Application using Streamlit and local models
 - [anze3db/django-tui](https://github.com/anze3db/django-tui) - Inspect and run Django Commands in a text-based user interface (TUI)
-- [getludic/ludic](https://github.com/getludic/ludic) - 🌳 A type-safe HTML template engine for Python. Build dynamic web pages using Python components with a React-like approach.
+- [getludic/ludic](https://github.com/getludic/ludic) - 🌳 Type-safe HTML components and template engine for Python, built on t-strings (PEP 750). Works with FastAPI, Django, Starlette and htmx.
 - [chriskuehl/dumb-pypi](https://github.com/chriskuehl/dumb-pypi) - PyPI generator, backed entirely by static files
 - [mutating/suby](https://github.com/mutating/suby) - Slightly simplified subprocesses
 - [rochacbruno/web-api-example](https://github.com/rochacbruno/web-api-example) - 
@@ -3365,7 +3365,7 @@
 - [joeyespo/flask-pytest](https://github.com/joeyespo/flask-pytest) - Runs pytest in a background process when DEBUG is True.
 - [heynemann/flask-debugtb-elasticsearch](https://github.com/heynemann/flask-debugtb-elasticsearch) - Flask Debug Toolbar panel for elasticsearch - Based on bobosss/flask_debugtoolbar_elasticsearch
 - [nils-werner/zget](https://github.com/nils-werner/zget) - Filename based peer to peer file transfer
-- [zacharyvoase/urlobject](https://github.com/zacharyvoase/urlobject) - Python library for manipulating URLs (and some URIs) in a more natural way.
+- [zacharyvoase/urlobject](https://github.com/zacharyvoase/urlobject) - [ARCHIVED] Python library for manipulating URLs (and some URIs) in a more natural way.
 - [Prooffreader/chorogrid](https://github.com/Prooffreader/chorogrid) - A python script to produce choropleths and colored square- and hex-grid maps
 - [iodine/slackmail](https://github.com/iodine/slackmail) - 
 - [tomerfiliba/plumbum](https://github.com/tomerfiliba/plumbum) - Plumbum: Shell Combinators
@@ -4524,6 +4524,7 @@
 
 ## Rust 
 
+- [Venom-a/excalidraw-rs](https://github.com/Venom-a/excalidraw-rs) - Excalidraw's editor as a native app for Windows and Linux, written in Rust
 - [arcboxlabs/arcbox](https://github.com/arcboxlabs/arcbox) - Run AI agents on real and isolated machines — own kernel, filesystem, and network — with &lt;100ms boot. Local first, OCI compatible, pure Rust.
 - [sandboard-app/sandboard](https://github.com/sandboard-app/sandboard) - Coordinate coding agents from a project board. Run tasks in OpenShell sandboxes and review pull requests on GitHub.
 - [Latias94/merman](https://github.com/Latias94/merman) - Mermaid.js, but headless, in Rust.
