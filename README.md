@@ -1268,7 +1268,7 @@
 - [dmaslov/flask-blog](https://github.com/dmaslov/flask-blog) - simple blog engine written on Flask
 - [mapstraction/mxn](https://github.com/mapstraction/mxn) - A Javascript Mapping Abstraction library.
 - [adewes/instant-feedback](https://github.com/adewes/instant-feedback) - A Flask application that allows you to add inline feedback elements to any website and collect user feedback on-the-fly. Built with Bootstrap, jQuery, font-awesome and MongoDB.
-- [highlightjs/highlight.js](https://github.com/highlightjs/highlight.js) - JavaScript syntax highlighter with language auto-detection and zero dependencies.
+- [highlightjs/highlight.js](https://github.com/highlightjs/highlight.js) - JavaScript syntax highlighter with zero dependencies.
 - [fguillen/MDMagick](https://github.com/fguillen/MDMagick) - Adding MarkDown helper buttons and preview for any input element
 - [jaridmargolin/formatter.js](https://github.com/jaridmargolin/formatter.js) - Format html inputs to match a specified pattern
 - [kbjr/DragDrop](https://github.com/kbjr/DragDrop) - A JavaScript micro-framework for adding drag-and-drop functionality to elements for advanced UI development
@@ -4524,7 +4524,7 @@
 
 ## Rust 
 
-- [Venom-a/excalidraw-rs](https://github.com/Venom-a/excalidraw-rs) - Excalidraw's editor as a native app for Windows and Linux, written in Rust
+- [Venom-a/excalidraw-rs](https://github.com/Venom-a/excalidraw-rs) - Excalidraw's editor as a native app for Windows, Linux and macOS, written in Rust
 - [arcboxlabs/arcbox](https://github.com/arcboxlabs/arcbox) - Run AI agents on real and isolated machines — own kernel, filesystem, and network — with &lt;100ms boot. Local first, OCI compatible, pure Rust.
 - [sandboard-app/sandboard](https://github.com/sandboard-app/sandboard) - Coordinate coding agents from a project board. Run tasks in OpenShell sandboxes and review pull requests on GitHub.
 - [Latias94/merman](https://github.com/Latias94/merman) - Mermaid.js, but headless, in Rust.
@@ -4588,7 +4588,7 @@
 - [ratatui/ratzilla](https://github.com/ratatui/ratzilla) - Build terminal-themed web applications with Rust and WebAssembly. Powered by Ratatui.
 - [forensicmatt/datatui](https://github.com/forensicmatt/datatui) - A Terminal UI for Data
 - [snipt/snipt](https://github.com/snipt/snipt) - Snipt is a powerful text snippet expansion tool!
-- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - See which apps are talking to the internet, where your traffic goes, and when connections break, all from your terminal.
+- [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 - [CompeyDev/ssh-portfolio](https://github.com/CompeyDev/ssh-portfolio) - introducing a portfolio as a tui app served over ssh!
 - [slint-ui/slint](https://github.com/slint-ui/slint) - Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.
 - [vipmax/ratatui-code-editor](https://github.com/vipmax/ratatui-code-editor) - A code editor widget for Ratatui
