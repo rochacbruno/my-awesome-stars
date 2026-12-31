@@ -83,7 +83,6 @@
 - [Svelte](#svelte)
 - [TSQL](#tsql)
 - [TeX](#tex)
-- [Text](#text)
 - [TypeScript](#typescript)
 - [V](#v)
 - [Vala](#vala)
@@ -5467,7 +5466,7 @@
 - [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) - Proxmox VE Helper-Scripts (Community Edition)
 - [YunoHost-Apps/snac_ynh](https://github.com/YunoHost-Apps/snac_ynh) - Snac package for YunoHost: A simple, minimalistic ActivityPub instance written in portable C
 - [openshift/release](https://github.com/openshift/release) - Release tooling for OpenShift
-- [zirconium-dev/zirconium](https://github.com/zirconium-dev/zirconium) - Opinionated Niri bootc image
+- [zirconium-dev/zirconium](https://github.com/zirconium-dev/zirconium) - Opinionated niri bootc image
 - [nextcloud/nextcloudpi](https://github.com/nextcloud/nextcloudpi) - 📦 Build code for NextcloudPi: Raspberry Pi, Odroid, Rock64, curl installer...
 - [shanemcd/ai-cmd](https://github.com/shanemcd/ai-cmd) - Zsh plugin to generate shell commands from natural language using local LLMs via ollama
 - [dpejoh/Adwaita-Colors](https://github.com/dpejoh/Adwaita-Colors) - Adwaita Colors customizes Adwaita icons to match your GNOME theme's accent color, providing a cohesive, personalized look.
@@ -5641,10 +5640,6 @@
 - [gokcehan/cheat-mugs](https://github.com/gokcehan/cheat-mugs) - 
 - [soulmachine/machine-learning-cheat-sheet](https://github.com/soulmachine/machine-learning-cheat-sheet) - Classical equations and diagrams in machine learning
 - [yograterol/libromongodb](https://github.com/yograterol/libromongodb) - Libro en Espanol sobre NoSQL y MongoDB
-
-## Text 
-
-- [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) - DNS-Blocklists: For a better internet - keep the internet clean!
 
 ## TypeScript 
 
